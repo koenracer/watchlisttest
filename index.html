@@ -1,0 +1,42 @@
+<!DOCTYPE html>
+<html lang="nl">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Movie Tracker</title>
+    <link rel="stylesheet" href="style.css" />
+  </head>
+  <body>
+    <header>
+      <h1>🎬 Mijn Movie Tracker</h1>
+      <input id="tmdbKey" type="password" placeholder="TMDb API v4 Token" />
+      <button onclick="saveTMDbKey()">Opslaan</button>
+    </header>
+
+    <main>
+      <section id="watching">
+        <h2>Nu aan het kijken</h2>
+        <div id="watchingList"></div>
+      </section>
+
+      <section id="add">
+        <h2>Nieuwe film/serie toevoegen</h2>
+        <input id="titleInput" type="text" placeholder="Titel..." />
+        <input id="timeInput" type="text" placeholder="Uur:Minuut (bv. 1:23)" />
+        <button onclick="addItem()">Toevoegen</button>
+      </section>
+
+      <section id="toWatch">
+        <h2>Nog te kijken</h2>
+        <div id="toWatchList"></div>
+      </section>
+
+      <section id="watched">
+        <h2>Al gekeken</h2>
+        <div id="watchedList"></div>
+      </section>
+    </main>
+
+    <script src="script.js"></script>
+  </body>
+</html>
